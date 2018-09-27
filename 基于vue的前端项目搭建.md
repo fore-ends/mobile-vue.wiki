@@ -134,6 +134,6 @@ const config = {
 * 为保证兼容性，不可以使用es6新增的原型方法 ，比如 Array.prototype.filter ,String.prototype.startWith等
  因为要使用这些方法，必须引入 babel-polyfill ,然后这个文件巨大。
 *  如有需要可使用lodash/core里等方法,链接[lodash/core](https://github.com/lodash/lodash/wiki/build-differences)
-## 三、下面是具体项目地址：
+## 三、下面是项目参考地址：
 * [单页面](https://github.com/delehei6309/birthday-vue)
 * [多页面](https://github.com/delehei6309/landing-page)
