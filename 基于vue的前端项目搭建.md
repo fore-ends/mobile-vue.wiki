@@ -14,14 +14,15 @@ Google出品，功能强大，但ag2及以上版本改动较大，学习成本�
 * 2.上手开发比较容易，有大量的开源项目借鉴，利于公司项目的平稳发展；
 * 3.灵活轻便，对于中小团队开发是最佳选择；
 * 4.vue是目前发展最快的一个前端框架，有很好的应用前景。
+* 5.学习成本低，适应开发人员变动；利于项目的长期发展、迭代、维护。
 ### 项目方案选择
 * 多页面（MultiPage Application，**MPA**）
-多页面跳转刷新所有资源，每个公共资源(js、css等)需选择性重新加载。页面切换加载缓慢，流畅度不够，用户体验比较差。适合做**活动页、推广页、分享页等落地页**。
+多页面跳转刷新所有资源，每个公共资源(js、css等)需选择性重新加载。页面切换加载缓慢，流畅度不够。适合做**活动页、推广页、分享页等落地页**。
 * 单页面（SinglePage Web Application，**SPA**）
 只有一张Web页面的应用，是一种从Web服务器加载的富客户端，单页面跳转仅刷新局部资源 ，公共资源(js、css等)仅需加载一次。页面片段间的切换快，用户体验良好，适合手机端 **web app、后台管理系统、以及完整的一个系统网站**开发。
-
+* 根据项目具体进行选择
 ## 二、具体实现（以单页面为例）
-### 1、项目框架组合：Webpack + Vue + Vuex + mint-Ui
+### 1、项目框架组合：[Webpack](https://www.webpackjs.com) + [Vue](https://cn.vuejs.org) + [Vuex](https://vuex.vuejs.org/zh/) + [mint-Ui](http://mint-ui.github.io/#!/zh-cn)
 * Webpack 基本配置
 ```javascript
 const config = {
@@ -93,10 +94,11 @@ const config = {
 * components 为公用组件，如Toast，Alert等
 * 采用less编译样式
 * tools 下为自己封装工具文件类
-* images 下使用图片，web pack配置会一起打包编译
+* images 下使用图片，webpack配置会一起打包编译
 * router 控制单页面路由
 
 ## 三、代码规范
+* 简单的规范，详细可以参考 [腾讯alloyteam团队前端代码规范](http://alloyteam.github.io/CodeGuide/)
 ### 1、命名规则
 * js，less文件用小写字母命名，单词之间以 - 分割，image文件实际上也应该如此
 * Vue 文件首字母大写，多个单词组成时，所有首字母大写，比如 Toast，BirthdayList
@@ -134,6 +136,6 @@ const config = {
 * 为保证兼容性，不可以使用es6新增的原型方法 ，比如 Array.prototype.filter ,String.prototype.startWith等
  因为要使用这些方法，必须引入 babel-polyfill ,然后这个文件巨大。
 *  如有需要可使用lodash/core里等方法,链接[lodash/core](https://github.com/lodash/lodash/wiki/build-differences)
-## 三、下面是项目参考地址：
+## 四、下面是项目参考地址：
 * [单页面](https://github.com/delehei6309/birthday-vue)
 * [多页面](https://github.com/delehei6309/landing-page)
