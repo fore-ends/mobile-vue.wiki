@@ -135,5 +135,5 @@ const config = {
  因为要使用这些方法，必须引入 babel-polyfill ,然后这个文件巨大。
 *  如有需要可使用lodash/core里等方法,链接[lodash/core](https://github.com/lodash/lodash/wiki/build-differences)
 ## 三、下面是具体项目地址：
-* [生日管家 birthday-vue](https://github.com/delehei6309/birthday-vue)
-* [点击此处访问demo](http://10.6.2.157:8081)
+* [单页面](https://github.com/delehei6309/birthday-vue)
+* [多页面](https://github.com/delehei6309/landing-page)
